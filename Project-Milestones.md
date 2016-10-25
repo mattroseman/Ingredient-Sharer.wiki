@@ -3,7 +3,7 @@ Welcome to the Ingredient-Sharer wiki!
 - [X] 9/7 Each project team reports team members and leader (subject line: “EECS 393 Project Team”)
 - [X] 9/26 Submit full software requirements specification, with inspection report (subject line: “EECS Software Requirements Specification”)
 - [X] 10/10 Submit software design document, with inspection report (subject line: “EECS 393 Design Document”)
-- [ ] 10/26 Schedule demo of: first project build/increment’s functionality; version control system use; automated unit testing 
+- [X] 10/26 Schedule demo of: first project build/increment’s functionality; version control system use; automated unit testing 
 - [ ] 11/7 Submit functional test plan and test-case descriptions (subject line: “EECS 393
 Functional Tests”)
 - [ ] 11/14 Schedule demo of functional testing, code coverage measurement, and use of
